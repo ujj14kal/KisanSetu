@@ -1,4 +1,4 @@
-const CACHE = "kisansetu-v5-design";
+const CACHE = "kisansetu-v6-design";
 const SHELL = [
   "/",
   "/index.html",
