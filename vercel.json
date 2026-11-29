@@ -1,0 +1,25 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/login-farmer.html", "destination": "/app.html", "permanent": true },
+    { "source": "/login-worker.html", "destination": "/app.html", "permanent": true },
+    { "source": "/create-account-farmer.html", "destination": "/farmers.html", "permanent": true },
+    { "source": "/create-account-worker.html", "destination": "/landlords.html", "permanent": true },
+    { "source": "/profile-farmer.html", "destination": "/app.html", "permanent": true },
+    { "source": "/profile-worker.html", "destination": "/app.html", "permanent": true },
+    { "source": "/search-farmers.html", "destination": "/landlords.html", "permanent": true },
+    { "source": "/auth-callback.html", "destination": "/app.html", "permanent": true },
+    { "source": "/reset-password.html", "destination": "/app.html", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ]
+}

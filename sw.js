@@ -1,10 +1,10 @@
-const CACHE = "kisansetu-v1";
+const CACHE = "kisansetu-v4-info";
 const SHELL = [
   "/",
   "/index.html",
   "/Home.css",
-  "/auth.css",
-  "/ks-utils.js",
+  "/site.css",
+  "/site.js",
   "/Assets/Images/favicon.svg",
   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css",
   "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js",

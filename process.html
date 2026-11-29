@@ -1,323 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net www.gstatic.com www.google.com apis.google.com checkout.razorpay.com api.razorpay.com cdn.razorpay.com; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data: blob: *.supabase.co lh3.googleusercontent.com; connect-src 'self' www.google.com *.supabase.co wss://*.supabase.co securetoken.googleapis.com identitytoolkit.googleapis.com www.googleapis.com api.razorpay.com checkout.razorpay.com cdn.razorpay.com cdn.jsdelivr.net www.gstatic.com; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; frame-src www.google.com kisan-setu-958ed.firebaseapp.com api.razorpay.com checkout.razorpay.com accounts.google.com; object-src 'none'; base-uri 'self';">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How It Works | Kisaan Setu</title>
-  <meta name="description" content="Learn how Kisaan Setu works for farmers and landlords — verified profiles, secure hiring, and transparent job history.">
-  <meta property="og:title" content="How It Works | Kisaan Setu">
-  <meta property="og:description" content="Learn how Kisaan Setu works for farmers and landlords — verified profiles, secure hiring, and transparent job history.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kisansetu.in/process.html">
-  <meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How It Works | Kisaan Setu">
-  <meta name="twitter:image" content="https://kisansetu.in/Assets/Images/og-image.png">
-  <link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
-  <link rel="manifest" href="manifest.json">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="Home.css">
-  <style>
-    .proc-hero {
-      background: linear-gradient(135deg, #091509 0%, #122515 35%, #1a4d1e 65%, #2e7d32 100%);
-      color: #fff;
-      padding: 88px 0 64px;
-      text-align: center;
-    }
-    .proc-hero .ks-eyebrow {
-      background: rgba(255,255,255,.12);
-      border: 1px solid rgba(255,255,255,.22);
-    }
-    .proc-hero h1 {
-      font-family: 'Baloo 2', system-ui, sans-serif;
-      font-size: 2.8rem;
-      font-weight: 800;
-      line-height: 1.1;
-      margin: 16px 0 14px;
-    }
-    .proc-hero p {
-      font-size: 1rem;
-      color: rgba(255,255,255,.72);
-      max-width: 520px;
-      margin: 0 auto;
-      line-height: 1.7;
-    }
-    .proc-guarantee {
-      background: var(--g-dark);
-      padding: 56px 0;
-    }
-    .proc-guarantee-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-    .proc-guarantee-item {
-      text-align: center;
-      color: rgba(255,255,255,.85);
-    }
-    .proc-guarantee-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: rgba(255,255,255,.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 14px;
-      color: #a5d6a7;
-    }
-    .proc-guarantee-item h5 {
-      font-family: 'Baloo 2', system-ui, sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 6px;
-    }
-    .proc-guarantee-item p {
-      font-size: .85rem;
-      color: rgba(255,255,255,.6);
-      margin: 0;
-      line-height: 1.6;
-    }
-    @media (max-width: 767px) {
-      .proc-hero h1 { font-size: 2rem; }
-      .proc-guarantee-grid { grid-template-columns: 1fr; gap: 20px; }
-    }
-    @media (max-width: 991px) {
-      .proc-guarantee-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data:; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; connect-src 'self' cdn.jsdelivr.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How it works — Kisaan Setu</title>
+<meta name="description" content="Step by step: how hiring requests, job posts, chat, work logs, ratings and Aadhaar checks work on Kisaan Setu.">
+<link rel="canonical" href="https://kisansetu.in/process.html">
+<meta property="og:title" content="How it works — Kisaan Setu">
+<meta property="og:description" content="Step by step: how hiring requests, job posts, chat, work logs, ratings and Aadhaar checks work on Kisaan Setu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kisansetu.in/process.html">
+<meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="Home.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top ks-nav">
   <div class="container">
     <a class="navbar-brand ks-brand" href="index.html">🌾 Kisaan Setu</a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-center gap-1">
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Info</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link active fw-semibold" href="process.html">Process</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="support.html">Support</a></li>
-        <li class="nav-item dropdown ms-2">
-          <a class="btn btn-success px-4 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Login</a>
-          <ul class="dropdown-menu dropdown-menu-end">
-            <li><a class="dropdown-item" href="login-farmer.html">🌾 Login as Farmer</a></li>
-            <li><a class="dropdown-item" href="login-worker.html">🏡 Login as Landlord</a></li>
-          </ul>
-        </li>
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="farmers.html">For farmers</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="landlords.html">For landlords</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link active" href="process.html" aria-current="page">How it works</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="safety.html">Safety</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Crop guide</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-link" href="support.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link ks-nav-app" href="app.html">Get the app</a></li>
       </ul>
     </div>
   </div>
 </nav>
-
-<!-- HERO -->
-<section class="proc-hero">
+<main>
+<section class="ks-page-hero">
   <div class="container">
-    <span class="ks-eyebrow">Platform Guide</span>
-    <h1>How Kisaan Setu Works</h1>
-    <p>Two roles, one transparent process. Here's exactly what happens from sign-up to hire — no hidden steps, no agents.</p>
+    <span class="ks-eyebrow">How it works</span>
+    <h1>From first search to finished work</h1>
+    <p>Here's exactly what happens between a farmer and a landlord on Kisaan Setu — every step, both sides, no hidden parts.</p>
   </div>
 </section>
 
-<!-- STEP PANELS -->
-<section class="ks-how">
+<section class="ks-section">
   <div class="container">
     <div class="ks-section-header">
-      <span class="ks-section-label">The Process</span>
-      <h2>Step by step, for both sides</h2>
-      <p>Farmers get found, landlords hire directly. The entire flow is designed to remove intermediaries.</p>
+      <span class="ks-section-label">Path 1</span>
+      <h2>A landlord sends a hiring request</h2>
     </div>
-
-    <div class="row g-4">
-
-      <!-- FARMER STEPS -->
-      <div class="col-lg-6">
-        <div class="ks-role-card">
-          <div class="ks-role-tag farmer-tag">For Farmers</div>
-          <h3 class="ks-role-title">Get hired directly</h3>
-          <p class="ks-role-sub">Build a verified profile, get discovered by employers, and manage your work history — all without paying anyone a commission.</p>
-          <div class="ks-steps">
-            <div class="ks-step">
-              <span class="ks-step-num">01</span>
-              <div class="ks-step-body">
-                <strong>Sign up with your mobile number</strong>
-                <p>Register using your phone. An OTP is sent to verify you're a real person before your account is created.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">02</span>
-              <div class="ks-step-body">
-                <strong>Verify your identity with Aadhaar</strong>
-                <p>Complete Aadhaar OTP verification. This is what makes your profile trusted — employers can see you're a real, verified person.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">03</span>
-              <div class="ks-step-body">
-                <strong>Build your profile</strong>
-                <p>Add your farming skills, preferred work types, location, and availability. Upload a photo. The more complete your profile, the more visible you are.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">04</span>
-              <div class="ks-step-body">
-                <strong>Get discovered by landlords</strong>
-                <p>Verified landlords search profiles by location and skill. Your profile appears in results automatically once complete.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">05</span>
-              <div class="ks-step-body">
-                <strong>Accept or decline hiring requests</strong>
-                <p>When a landlord is interested, you receive a hiring request in your dashboard. Review the details and respond on your own terms.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">06</span>
-              <div class="ks-step-body">
-                <strong>Build your work history</strong>
-                <p>Every accepted request is logged. Over time this builds your credibility and helps you get hired faster in the future.</p>
-              </div>
-            </div>
-          </div>
-          <a href="login-farmer.html" class="ks-role-cta farmer-cta">Get started as a farmer →</a>
-        </div>
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <ol class="ks-timeline"><li><strong>Landlord searches</strong><p>With an active subscription, the landlord searches farmers by place or distance and opens profiles to see skills, availability, ratings and verification status.</p></li><li><strong>Request sent</strong><p>The landlord taps <em>Send hiring request</em>. Only one request to the same farmer can be waiting at a time. The farmer gets a notification.</p></li><li><strong>Farmer decides</strong><p>The farmer sees who is asking and the details of their land and work, then accepts or declines.</p></li><li><strong>If declined</strong><p>The landlord is told and must wait 6 hours before sending that farmer another request.</p></li><li><strong>If accepted</strong><p>Chat opens for both. Each can see the other's phone number to call. Both agree wages, dates and duties directly.</p></li><li><strong>During the work</strong><p>Either side can add entries to the shared work log (days, rate, amount) and mark them paid.</p></li><li><strong>Afterwards</strong><p>Both can leave a 1–5 star rating with tags and a comment. It appears on the other person's profile.</p></li></ol>
       </div>
-
-      <!-- LANDLORD STEPS -->
-      <div class="col-lg-6">
-        <div class="ks-role-card landlord-role-card">
-          <div class="ks-role-tag landlord-tag">For Landlords</div>
-          <h3 class="ks-role-title">Hire with confidence</h3>
-          <p class="ks-role-sub">Search verified farmer profiles, send direct hiring requests, and keep a clear record of every engagement — no brokers, no commissions.</p>
-          <div class="ks-steps">
-            <div class="ks-step">
-              <span class="ks-step-num">01</span>
-              <div class="ks-step-body">
-                <strong>Register and verify</strong>
-                <p>Create your account with your mobile number and complete Aadhaar verification. This unlocks access to verified farmer profiles.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">02</span>
-              <div class="ks-step-body">
-                <strong>Activate your subscription</strong>
-                <p>A simple ₹49/month subscription gives landlords full access to search and contact farmers. No hidden charges, cancel anytime.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">03</span>
-              <div class="ks-step-body">
-                <strong>Search farmers by location and skill</strong>
-                <p>Filter profiles by district, work type, and availability. Every profile you see is Aadhaar-verified — no anonymous or fake accounts.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">04</span>
-              <div class="ks-step-body">
-                <strong>Send a direct hiring request</strong>
-                <p>Contact farmers directly through the platform. No agent fees, no middlemen. Just a straightforward request the farmer can accept or decline.</p>
-              </div>
-            </div>
-            <div class="ks-step">
-              <span class="ks-step-num">05</span>
-              <div class="ks-step-body">
-                <strong>Communicate via in-app chat</strong>
-                <p>Once a request is accepted, both parties can message through encrypted in-platform chat. No need to share personal phone numbers.</p>
-              </div>
-            </div>
-          </div>
-          <a href="login-worker.html" class="ks-role-cta landlord-cta">Get started as a landlord →</a>
-        </div>
+      <div class="col-lg-5">
+        <div class="ks-callout info"><span class="em">🔔</span><p>Notifications are sent for new requests, accepted or declined requests, messages, applications, ratings and work-log updates. While the app is open they arrive instantly; when it's closed they're checked about every 15 minutes, and Android may delay them longer when the phone is saving battery.</p></div>
+        <div class="ks-callout note"><span class="em">📝</span><p>Nothing on Kisaan Setu is a binding job contract. It's a way to find each other and keep a record — the agreement itself is between the farmer and the landlord.</p></div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- TRUST GUARANTEES -->
-<section class="proc-guarantee">
+<section class="ks-section alt">
   <div class="container">
-    <div class="ks-section-header light">
-      <span class="ks-section-label light">Our Guarantee</span>
-      <h2>What's true at every step</h2>
-      <p>These principles are non-negotiable, regardless of who you are or where you are on the platform.</p>
+    <div class="ks-section-header">
+      <span class="ks-section-label">Path 2</span>
+      <h2>A landlord posts a job, farmers apply</h2>
     </div>
-    <div class="proc-guarantee-grid">
-      <div class="proc-guarantee-item">
-        <div class="proc-guarantee-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            <polyline points="9 12 11 14 15 10"/>
-          </svg>
-        </div>
-        <h5>No fake profiles</h5>
-        <p>Every account on the platform is Aadhaar-verified before it becomes visible to others.</p>
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <ol class="ks-timeline"><li><strong>Job posted</strong><p>The landlord adds a title, type of work, crop, location, acres, start date, number of days, wage per day, workers needed and any details.</p></li><li><strong>Farmers browse</strong><p>Farmers see open jobs in their Jobs tab with distance, wage, landlord rating and how many people have applied.</p></li><li><strong>Farmer applies</strong><p>With an optional note. A farmer can withdraw an application until it's answered.</p></li><li><strong>Landlord chooses</strong><p>The landlord sees each applicant's profile and rating and taps <em>Hire</em> or <em>Decline</em>. Declined applicants are told politely.</p></li><li><strong>Hired</strong><p>Hiring works exactly like an accepted request: chat, call, work log and ratings all open up.</p></li><li><strong>Post closed</strong><p>The landlord can close the post to stop new applications, reopen it, or delete it.</p></li></ol>
       </div>
-      <div class="proc-guarantee-item">
-        <div class="proc-guarantee-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
-          </svg>
-        </div>
-        <h5>Zero agent commissions</h5>
-        <p>Farmers keep 100% of what they earn. Landlords pay a flat platform fee, not a cut per hire.</p>
-      </div>
-      <div class="proc-guarantee-item">
-        <div class="proc-guarantee-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="16" y1="13" x2="8" y2="13"/>
-            <line x1="16" y1="17" x2="8" y2="17"/>
-          </svg>
-        </div>
-        <h5>Transparent history</h5>
-        <p>Every hiring request — accepted or declined — is recorded so both sides have a clear, auditable record.</p>
+      <div class="col-lg-5">
+        <div class="ks-callout good"><span class="em">🧑‍🌾</span><p>Farmers never pay to apply or to be hired. Landlords need an active subscription to post jobs and to hire.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA BAND -->
+<section class="ks-section">
+  <div class="container">
+    <div class="ks-section-header">
+      <span class="ks-section-label">Identity</span>
+      <h2>How Aadhaar verification works</h2>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <ol class="ks-timeline"><li><strong>Upload</strong><p>During sign-up, users give consent and upload photos of the front and back of their Aadhaar card.</p></li><li><strong>Stored privately</strong><p>The photos go to private storage. Only the user and Kisaan Setu's reviewers can open them.</p></li><li><strong>Reviewed by our team</strong><p>A reviewer checks the card and either approves it or asks the user to re-upload with a short note.</p></li><li><strong>Badge shown</strong><p>Approved profiles show <strong>Aadhaar verified</strong>. Others show <strong>Verification pending</strong>.</p></li></ol>
+      </div>
+      <div class="col-lg-5">
+        <div class="ks-callout note"><span class="em">ℹ️</span><p>This is a manual document check, not a UIDAI e-KYC. It confirms identity only — it does not confirm skills, experience or land ownership.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="ks-cta-band">
   <div class="container">
     <div class="ks-cta-band-inner">
-      <div class="ks-cta-band-text">
-        <h2>Ready to get started?</h2>
-        <p>Free for farmers. Simple subscription for landlords.</p>
-      </div>
+      <div class="ks-cta-band-text"><h2>Want to try Kisaan Setu?</h2><p>Everything happens in our Android app — see how to get it.</p></div>
       <div class="ks-cta-band-btns">
-        <a href="login-farmer.html" class="btn btn-light fw-semibold px-5">Join as Farmer</a>
-        <a href="login-worker.html" class="btn btn-outline-light fw-semibold px-5">Join as Landlord</a>
+        <a href="app.html" class="btn btn-light fw-semibold px-5">Get the app</a>
+        <a href="faq.html" class="btn btn-outline-light fw-semibold px-5">Read the FAQ</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
+</main>
 <footer class="ks-footer-new">
   <div class="container">
     <div class="ks-footer-grid">
       <div class="ks-footer-about">
         <span class="ks-footer-brand">🌾 Kisaan Setu</span>
-        <p>Agricultural employment,<br>direct and verified.</p>
+        <p>Connecting farmers and landowners<br>directly, through our Android app.</p>
       </div>
       <div class="ks-footer-col">
-        <h6>Platform</h6>
-        <a href="process.html">How It Works</a>
-        <a href="info.html">Agricultural Info</a>
-        <a href="support.html">Support</a>
+        <h6>Learn</h6>
+        <a href="farmers.html">For farmers</a>
+        <a href="landlords.html">For landlords</a>
+        <a href="process.html">How it works</a>
+        <a href="safety.html">Safety &amp; privacy</a>
       </div>
       <div class="ks-footer-col">
-        <h6>Account</h6>
-        <a href="login-farmer.html">Farmer Login</a>
-        <a href="login-worker.html">Landlord Login</a>
+        <h6>Resources</h6>
+        <a href="info.html">Crop guide</a>
+        <a href="faq.html">FAQ</a>
+        <a href="app.html">Get the app</a>
+        <a href="support.html">Contact</a>
       </div>
       <div class="ks-footer-col">
         <h6>Legal</h6>
@@ -326,12 +142,11 @@
       </div>
     </div>
     <div class="ks-footer-bottom">
-      <p>© 2026 Kisaan Setu. All rights reserved.</p>
+      <p>© 2026 Kisaan Setu. This website is for information only — accounts, hiring and payments happen in the Kisaan Setu Android app.</p>
     </div>
   </div>
 </footer>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js");</script>
+<script src="site.js"></script>
 </body>
 </html>
