@@ -1,152 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data:; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; connect-src 'self' cdn.jsdelivr.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; img-src 'self' data:; font-src 'self' fonts.gstatic.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works — Kisaan Setu</title>
 <meta name="description" content="Step by step: how hiring requests, job posts, chat, work logs, ratings and Aadhaar checks work on Kisaan Setu.">
-<link rel="canonical" href="https://kisansetu.in/process.html">
+<meta name="theme-color" content="#1b5e20">
+<link rel="canonical" href="https://kisan-setu-vert.vercel.app/process.html">
+<meta property="og:site_name" content="Kisaan Setu">
 <meta property="og:title" content="How it works — Kisaan Setu">
 <meta property="og:description" content="Step by step: how hiring requests, job posts, chat, work logs, ratings and Aadhaar checks work on Kisaan Setu.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kisansetu.in/process.html">
-<meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
+<meta property="og:url" content="https://kisan-setu-vert.vercel.app/process.html">
+<meta property="og:image" content="https://kisan-setu-vert.vercel.app/Assets/Images/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="Assets/Images/icon-192.png">
 <link rel="manifest" href="manifest.json">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="Home.css">
-<link rel="stylesheet" href="site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top ks-nav">
-  <div class="container">
-    <a class="navbar-brand ks-brand" href="index.html">🌾 Kisaan Setu</a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="farmers.html">For farmers</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="landlords.html">For landlords</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link active" href="process.html" aria-current="page">How it works</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="safety.html">Safety</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Crop guide</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="faq.html">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="support.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-app" href="app.html">Get the app</a></li>
-      </ul>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Kisaan Setu home"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+    <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farmers.html">Farmers</a></li>
+        <li><a href="landlords.html">Landlords</a></li>
+        <li><a href="process.html" aria-current="page">How it works</a></li>
+        <li><a href="safety.html">Safety</a></li>
+        <li><a href="info.html">Crop guide</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="support.html">Contact</a></li>
+        <li class="mobile-cta"><a href="app.html">Get the app</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="app.html"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a>
   </div>
-</nav>
-<main>
-<section class="ks-page-hero">
-  <div class="container">
-    <span class="ks-eyebrow">How it works</span>
-    <h1>From first search to finished work</h1>
-    <p>Here's exactly what happens between a farmer and a landlord on Kisaan Setu — every step, both sides, no hidden parts.</p>
-  </div>
-</section>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>How it works</span></nav><span class="eyebrow">How it works</span><h1>From first search to finished work</h1><p>Exactly what happens between a farmer and a landlord on Kisaan Setu — both paths, every step, nothing hidden.</p></div></section>
 
-<section class="ks-section">
+<section class="section">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Path 1</span>
-      <h2>A landlord sends a hiring request</h2>
-    </div>
-    <div class="row g-5">
-      <div class="col-lg-7">
-        <ol class="ks-timeline"><li><strong>Landlord searches</strong><p>With an active subscription, the landlord searches farmers by place or distance and opens profiles to see skills, availability, ratings and verification status.</p></li><li><strong>Request sent</strong><p>The landlord taps <em>Send hiring request</em>. Only one request to the same farmer can be waiting at a time. The farmer gets a notification.</p></li><li><strong>Farmer decides</strong><p>The farmer sees who is asking and the details of their land and work, then accepts or declines.</p></li><li><strong>If declined</strong><p>The landlord is told and must wait 6 hours before sending that farmer another request.</p></li><li><strong>If accepted</strong><p>Chat opens for both. Each can see the other's phone number to call. Both agree wages, dates and duties directly.</p></li><li><strong>During the work</strong><p>Either side can add entries to the shared work log (days, rate, amount) and mark them paid.</p></li><li><strong>Afterwards</strong><p>Both can leave a 1–5 star rating with tags and a comment. It appears on the other person's profile.</p></li></ol>
+    <div class="split">
+      <div class="reveal">
+        <span class="eyebrow">Path 1</span>
+        <h2>A landlord sends a hiring request</h2>
+        <ol class="timeline"><li><strong>Landlord searches</strong><p>With an active subscription, the landlord searches farmers by place or distance and opens profiles to see skills, availability, ratings and verification status.</p></li><li><strong>Request sent</strong><p>The landlord taps <em>Send hiring request</em>. Only one request to the same farmer can be waiting at a time. The farmer gets a notification.</p></li><li><strong>Farmer decides</strong><p>The farmer sees who is asking and the details of their land and work, then accepts or declines.</p></li><li><strong>If declined</strong><p>The landlord is told and must wait 6 hours before asking that farmer again.</p></li><li><strong>If accepted</strong><p>Chat opens for both, and each can see the other's phone number to call. They agree wages, dates and duties directly.</p></li><li><strong>During and after</strong><p>Either side adds entries to the shared work log and marks them paid. When done, both can leave a 1–5 star rating.</p></li></ol>
       </div>
-      <div class="col-lg-5">
-        <div class="ks-callout info"><span class="em">🔔</span><p>Notifications are sent for new requests, accepted or declined requests, messages, applications, ratings and work-log updates. While the app is open they arrive instantly; when it's closed they're checked about every 15 minutes, and Android may delay them longer when the phone is saving battery.</p></div>
-        <div class="ks-callout note"><span class="em">📝</span><p>Nothing on Kisaan Setu is a binding job contract. It's a way to find each other and keep a record — the agreement itself is between the farmer and the landlord.</p></div>
+      <div class="split-media reveal">
+        <img src="Assets/Images/web/handshake.webp" alt="A landowner and a farmer shaking hands" width="504" height="510" loading="lazy">
+        <div class="float-chip"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 0 0 1.4 0l4.3-4.3a2 2 0 0 0 0-2.8L14 7.2a2 2 0 0 0-2.8 0L10 8.4"/><path d="m21 11-3.3-3.3"/><path d="M3 11 9.6 4.4a2 2 0 0 1 2.8 0"/><path d="m3 11 7.5 7.5a1 1 0 0 0 1.4 0"/><path d="m7.5 13.5 2 2M5 11l2.5-2.5"/></svg></span><div><b>Request accepted</b><small>Chat and calling are now open</small></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ks-section alt">
+<section class="section section-alt">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Path 2</span>
-      <h2>A landlord posts a job, farmers apply</h2>
-    </div>
-    <div class="row g-5">
-      <div class="col-lg-7">
-        <ol class="ks-timeline"><li><strong>Job posted</strong><p>The landlord adds a title, type of work, crop, location, acres, start date, number of days, wage per day, workers needed and any details.</p></li><li><strong>Farmers browse</strong><p>Farmers see open jobs in their Jobs tab with distance, wage, landlord rating and how many people have applied.</p></li><li><strong>Farmer applies</strong><p>With an optional note. A farmer can withdraw an application until it's answered.</p></li><li><strong>Landlord chooses</strong><p>The landlord sees each applicant's profile and rating and taps <em>Hire</em> or <em>Decline</em>. Declined applicants are told politely.</p></li><li><strong>Hired</strong><p>Hiring works exactly like an accepted request: chat, call, work log and ratings all open up.</p></li><li><strong>Post closed</strong><p>The landlord can close the post to stop new applications, reopen it, or delete it.</p></li></ol>
+    <div class="split reverse">
+      <div class="reveal">
+        <span class="eyebrow">Path 2</span>
+        <h2>A landlord posts a job, farmers apply</h2>
+        <ol class="timeline"><li><strong>Job posted</strong><p>Title, type of work, crop, location, acres, start date, number of days, wage per day, workers needed and any details.</p></li><li><strong>Farmers browse</strong><p>Farmers see open jobs with distance, wage, the landlord's rating and how many have applied.</p></li><li><strong>Farmer applies</strong><p>With an optional note, and can withdraw until it's answered.</p></li><li><strong>Landlord chooses</strong><p>Sees each applicant's profile and rating, then taps <em>Hire</em> or <em>Decline</em>. Declined applicants are told politely.</p></li><li><strong>Hired</strong><p>Works exactly like an accepted request: chat, call, work log and ratings all open up.</p></li></ol>
+        <div class="callout good"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><p>Farmers never pay to apply or to be hired. Landlords need an active subscription to post jobs and to hire.</p></div>
       </div>
-      <div class="col-lg-5">
-        <div class="ks-callout good"><span class="em">🧑‍🌾</span><p>Farmers never pay to apply or to be hired. Landlords need an active subscription to post jobs and to hire.</p></div>
+      <div class="split-media reveal">
+        <img src="Assets/Images/web/field-workers.webp" alt="Farm workers harvesting in a green field" width="1200" height="800" loading="lazy">
+        <div class="float-chip"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg></span><div><b>Wheat harvest · 5 days</b><small>₹600/day · 3 workers</small></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ks-section">
+<section class="section">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Identity</span>
-      <h2>How Aadhaar verification works</h2>
-    </div>
-    <div class="row g-5">
-      <div class="col-lg-7">
-        <ol class="ks-timeline"><li><strong>Upload</strong><p>During sign-up, users give consent and upload photos of the front and back of their Aadhaar card.</p></li><li><strong>Stored privately</strong><p>The photos go to private storage. Only the user and Kisaan Setu's reviewers can open them.</p></li><li><strong>Reviewed by our team</strong><p>A reviewer checks the card and either approves it or asks the user to re-upload with a short note.</p></li><li><strong>Badge shown</strong><p>Approved profiles show <strong>Aadhaar verified</strong>. Others show <strong>Verification pending</strong>.</p></li></ol>
-      </div>
-      <div class="col-lg-5">
-        <div class="ks-callout note"><span class="em">ℹ️</span><p>This is a manual document check, not a UIDAI e-KYC. It confirms identity only — it does not confirm skills, experience or land ownership.</p></div>
-      </div>
-    </div>
+    <div class="section-head reveal"><span class="eyebrow">Identity</span><h2>How the Aadhaar check works</h2><p>A manual document review by Kisaan Setu's team — not a UIDAI e-KYC.</p></div>
+    <ol class="steps"><li class="reveal"><h4>Upload</h4><p>During sign-up, users give consent and upload photos of the front and back of their Aadhaar card.</p></li><li class="reveal"><h4>Stored privately</h4><p>The photos go to private storage. Only the user and Kisaan Setu's reviewers can open them.</p></li><li class="reveal"><h4>Reviewed</h4><p>A reviewer approves the card, or asks the user to re-upload with a short note explaining why.</p></li><li class="reveal"><h4>Badge shown</h4><p>Approved profiles show <strong>Aadhaar verified</strong>; others show <strong>Verification pending</strong>.</p></li></ol>
+    <div class="callout note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3Z"/><path d="M12 9v4M12 17h.01"/></svg><p>The check confirms identity only — not skills, experience or land ownership.</p></div>
   </div>
 </section>
-<section class="ks-cta-band">
+
+<section class="section section-cream">
   <div class="container">
-    <div class="ks-cta-band-inner">
-      <div class="ks-cta-band-text"><h2>Want to try Kisaan Setu?</h2><p>Everything happens in our Android app — see how to get it.</p></div>
-      <div class="ks-cta-band-btns">
-        <a href="app.html" class="btn btn-light fw-semibold px-5">Get the app</a>
-        <a href="faq.html" class="btn btn-outline-light fw-semibold px-5">Read the FAQ</a>
-      </div>
-    </div>
+    <div class="section-head reveal"><span class="eyebrow">Notifications</span><h2>Knowing when something happens</h2></div>
+    <div class="grid grid-3"><div class="card hover reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span><h4>What you're told about</h4><p>New requests, accepted or declined requests, messages, job applications, ratings and work-log updates.</p></div><div class="card hover reveal"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><h4>How quickly</h4><p>Instantly while the app is open. When it's closed, the app checks about every 15 minutes — Android may delay this when saving battery.</p></div><div class="card hover reveal"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 16 3-8 3 8c-.9.7-1.9 1-3 1s-2.1-.3-3-1ZM2 16l3-8 3 8c-.9.7-1.9 1-3 1s-2.1-.3-3-1Z"/><path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span><h4>Not a contract</h4><p>Nothing on Kisaan Setu is a binding job contract. It's a way to find each other and keep a shared record.</p></div></div>
   </div>
 </section>
+<section class="section-sm"><div class="container"><div class="cta-band reveal">
+  <div><h2>Ready to try Kisaan Setu?</h2><p>Everything happens in our Android app. See how to get it and what it needs.</p></div>
+  <div class="actions"><a class="btn btn-gold" href="app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a><a class="btn btn-ghost-light" href="faq.html">Read the FAQ</a></div>
+</div></div></section>
 
 </main>
-<footer class="ks-footer-new">
+<footer class="site-footer">
   <div class="container">
-    <div class="ks-footer-grid">
-      <div class="ks-footer-about">
-        <span class="ks-footer-brand">🌾 Kisaan Setu</span>
-        <p>Connecting farmers and landowners<br>directly, through our Android app.</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+        <p>An Android app that connects farmers looking for work with landowners who need help — directly, without agents.</p>
       </div>
-      <div class="ks-footer-col">
-        <h6>Learn</h6>
-        <a href="farmers.html">For farmers</a>
-        <a href="landlords.html">For landlords</a>
-        <a href="process.html">How it works</a>
-        <a href="safety.html">Safety &amp; privacy</a>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="farmers.html">For farmers</a></li><li><a href="landlords.html">For landlords</a></li><li><a href="process.html">How it works</a></li><li><a href="safety.html">Safety &amp; privacy</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Resources</h6>
-        <a href="info.html">Crop guide</a>
-        <a href="faq.html">FAQ</a>
-        <a href="app.html">Get the app</a>
-        <a href="support.html">Contact</a>
+      <div>
+        <h4>Resources</h4>
+        <ul><li><a href="info.html">Crop guide</a></li><li><a href="faq.html">FAQ</a></li><li><a href="app.html">Get the app</a></li><li><a href="support.html">Contact</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Legal</h6>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul>
       </div>
     </div>
-    <div class="ks-footer-bottom">
-      <p>© 2026 Kisaan Setu. This website is for information only — accounts, hiring and payments happen in the Kisaan Setu Android app.</p>
+    <div class="footer-note">
+      <span>© 2026 Kisaan Setu</span>
+      <span>This website is for information only. Accounts, hiring and payments happen in the Android app.</span>
     </div>
   </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="site.js"></script>
 </body>
 </html>

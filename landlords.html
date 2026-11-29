@@ -1,155 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data:; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; connect-src 'self' cdn.jsdelivr.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; img-src 'self' data:; font-src 'self' fonts.gstatic.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>For landlords — Kisaan Setu</title>
 <meta name="description" content="Search farmers near your land, send hiring requests or post jobs, chat and keep a shared work log. ₹49/month, cancel any time in the app.">
-<link rel="canonical" href="https://kisansetu.in/landlords.html">
+<meta name="theme-color" content="#1b5e20">
+<link rel="canonical" href="https://kisan-setu-vert.vercel.app/landlords.html">
+<meta property="og:site_name" content="Kisaan Setu">
 <meta property="og:title" content="For landlords — Kisaan Setu">
 <meta property="og:description" content="Search farmers near your land, send hiring requests or post jobs, chat and keep a shared work log. ₹49/month, cancel any time in the app.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kisansetu.in/landlords.html">
-<meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
+<meta property="og:url" content="https://kisan-setu-vert.vercel.app/landlords.html">
+<meta property="og:image" content="https://kisan-setu-vert.vercel.app/Assets/Images/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="Assets/Images/icon-192.png">
 <link rel="manifest" href="manifest.json">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="Home.css">
-<link rel="stylesheet" href="site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="Assets/Images/web/handshake.webp" fetchpriority="high">
+<script src="site.js" defer></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top ks-nav">
-  <div class="container">
-    <a class="navbar-brand ks-brand" href="index.html">🌾 Kisaan Setu</a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="farmers.html">For farmers</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link active" href="landlords.html" aria-current="page">For landlords</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="process.html">How it works</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="safety.html">Safety</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Crop guide</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="faq.html">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="support.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-app" href="app.html">Get the app</a></li>
-      </ul>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Kisaan Setu home"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+    <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farmers.html">Farmers</a></li>
+        <li><a href="landlords.html" aria-current="page">Landlords</a></li>
+        <li><a href="process.html">How it works</a></li>
+        <li><a href="safety.html">Safety</a></li>
+        <li><a href="info.html">Crop guide</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="support.html">Contact</a></li>
+        <li class="mobile-cta"><a href="app.html">Get the app</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="app.html"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a>
   </div>
-</nav>
-<main>
-<section class="ks-page-hero">
-  <div class="container">
-    <span class="ks-eyebrow">For landlords</span>
-    <h1>Find farmers for your land</h1>
-    <p>Search farmer profiles near you, send hiring requests or post a job, and manage everything — chat, calls, work records and ratings — in one app.</p>
-  </div>
-</section>
+</header>
+<main id="main">
+<section class="page-hero has-img"><div class="container page-hero-grid">
+  <div><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>For landlords</span></nav><span class="eyebrow">For landlords</span><h1>Find farmers for your land</h1><p>Search farmer profiles near you, send hiring requests or post a job, and manage chat, calls, work records and ratings in one app.</p><div class="hero-actions"><a class="btn btn-gold" href="app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a><a class="btn btn-ghost-light" href="#subscription">₹49/month plan</a></div></div>
+  <div class="page-hero-img"><img src="Assets/Images/web/handshake.webp" alt="A landowner and a farmer shaking hands in a field" width="500" height="475" fetchpriority="high"></div>
+</div></section>
 
-<section class="ks-section">
+<section class="section">
   <div class="container">
-    <div class="row g-5">
-      <div class="col-lg-6">
-        <h2>Getting started</h2>
-        <ol class="ks-timeline"><li><strong>Create your account</strong><p>Username, password, email and a mobile number verified by OTP.</p></li><li><strong>Describe your land</strong><p>Where it is, its size, the type of farming, the work you need and your daily budget.</p></li><li><strong>Upload your Aadhaar card</strong><p>Our team reviews it; approved profiles show a Verified badge.</p></li><li><strong>Subscribe for ₹49/month</strong><p>Pay inside the app through Razorpay. This unlocks farmer search, hiring requests and job posts.</p></li></ol>
+    <div class="grid grid-2" style="gap:56px">
+      <div class="reveal">
+        <div class="section-head left reveal"><span class="eyebrow">Getting started</span><h2>Set up your account</h2></div>
+        <ol class="timeline"><li><strong>Create your account</strong><p>Username, password, email and a mobile number confirmed by OTP.</p></li><li><strong>Describe your land</strong><p>Where it is, its size, the type of farming, the work you need and your daily budget.</p></li><li><strong>Upload your Aadhaar card</strong><p>Our team reviews it; approved profiles show a Verified badge.</p></li><li><strong>Subscribe for ₹49/month</strong><p>Pay inside the app through Razorpay. This unlocks farmer search, hiring requests and job posts.</p></li></ol>
       </div>
-      <div class="col-lg-6">
-        <h2>Hiring</h2>
-        <ol class="ks-timeline"><li><strong>Search farmers</strong><p>By village, district or state — or tap <em>Near me</em> to search by distance (10 to 100 km). Filter by skill and availability; sort by nearest or top rated.</p></li><li><strong>Send a hiring request</strong><p>One tap. The farmer accepts or declines. If they decline, you can send them another request after 6 hours.</p></li><li><strong>Or post a job</strong><p>Add the work type, location, start date, number of days, wage per day and how many workers you need. Farmers apply; you hire or decline each one.</p></li><li><strong>Work together</strong><p>Once accepted, chat, call and keep a shared work log. Rate each other when the work is done.</p></li></ol>
+      <div class="reveal">
+        <div class="section-head left reveal"><span class="eyebrow">Hiring</span><h2>Two ways to hire</h2></div>
+        <ol class="timeline"><li><strong>Search farmers</strong><p>By village, district or state — or tap <em>Near me</em> to search 10 to 100 km around you. Filter by skill and availability; sort by nearest or top rated.</p></li><li><strong>Send a hiring request</strong><p>One tap. The farmer accepts or declines. After a decline you can ask the same farmer again in 6 hours.</p></li><li><strong>Or post a job</strong><p>Add work type, location, start date, days, wage per day and workers needed. Farmers apply; you hire or decline each one.</p></li><li><strong>Work together</strong><p>Once accepted: chat, call and keep a shared work log. Rate each other when the work is done.</p></li></ol>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ks-section alt">
+<section class="section section-alt">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Features</span>
-      <h2>What landlords get in the app</h2>
-    </div>
-    <div class="ks-feature-grid"><div class="ks-feature"><div class="ic">🔍</div><h4>Farmer search</h4><p>Up to 50 results per search, with distance, rating, Verified badge, skill, crops and availability on each card.</p></div><div class="ks-feature"><div class="ic">📍</div><h4>Near me</h4><p>Uses your phone's location (only if you allow it) to show farmers within the distance you choose.</p></div><div class="ks-feature"><div class="ic">📋</div><h4>Job posts</h4><p>Post work once and let farmers come to you. Close, reopen or delete a post whenever you like.</p></div><div class="ks-feature"><div class="ic">❤️</div><h4>Saved farmers</h4><p>Keep a shortlist of farmers you'd like to hire again.</p></div><div class="ks-feature"><div class="ic">📅</div><h4>See availability</h4><p>Check a farmer's calendar of free days before you send a request.</p></div><div class="ks-feature"><div class="ic">📞</div><h4>Call & chat</h4><p>After a farmer accepts, call them or chat with text, photos and voice notes.</p></div><div class="ks-feature"><div class="ic">📒</div><h4>Work log</h4><p>Record days and amounts, mark entries as paid, and share a summary.</p></div><div class="ks-feature"><div class="ic">⭐</div><h4>Ratings & reviews</h4><p>Read reviews left by other landlords, and leave your own after working together.</p></div><div class="ks-feature"><div class="ic">🧾</div><h4>Receipts</h4><p>Download a PDF receipt for each subscription payment from the app.</p></div><div class="ks-feature"><div class="ic">🌦️</div><h4>Weather & mandi</h4><p>Forecast for your area and today's crop prices.</p></div></div>
+    <div class="section-head reveal"><span class="eyebrow">Features</span><h2>Everything landlords get in the app</h2></div>
+    <div class="grid grid-2" style="gap:28px 40px"><div class="feature-row reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><div><h4>Farmer search</h4><p>Up to 50 results per search, with distance, rating, Verified badge, skill, crops and availability.</p></div></div><div class="feature-row reveal"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><h4>Near me</h4><p>Uses your phone's location — only if you allow it — to show farmers within the distance you choose.</p></div></div><div class="feature-row reveal"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg></span><div><h4>Job posts</h4><p>Post work once and let farmers come to you. Close, reopen or delete a post any time.</p></div></div><div class="feature-row reveal"><span class="icon-tile red"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></span><div><h4>Saved farmers</h4><p>Keep a shortlist of farmers you'd like to hire again.</p></div></div><div class="feature-row reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></span><div><h4>See availability</h4><p>Check a farmer's calendar of free days before sending a request.</p></div></div><div class="feature-row reveal"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><h4>Call & chat</h4><p>After a farmer accepts: call, or chat with text, photos and voice notes.</p></div></div><div class="feature-row reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5v0"/><path d="M19 19v3H6.5A2.5 2.5 0 0 1 4 19.5M8 7h7M8 11h5"/></svg></span><div><h4>Work log</h4><p>Record days and amounts, mark entries paid, and share a summary.</p></div></div><div class="feature-row reveal"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><div><h4>Ratings & reviews</h4><p>Read reviews from other landlords, and leave your own after working together.</p></div></div><div class="feature-row reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg></span><div><h4>Receipts</h4><p>Download a PDF receipt for each subscription payment in the app.</p></div></div><div class="feature-row reveal"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2M4.9 4.9l1.4 1.4M20 12h2M19.1 4.9l-1.4 1.4"/><path d="M15.9 13a4 4 0 1 0-7.6-2"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg></span><div><h4>Weather & mandi</h4><p>Forecast for your area and today's crop prices.</p></div></div></div>
   </div>
 </section>
 
-<section class="ks-section">
+<section class="section" id="subscription">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Subscription</span>
-      <h2>How the ₹49 plan works</h2>
+    <div class="section-head reveal"><span class="eyebrow">Subscription</span><h2>How the ₹49 plan works</h2></div>
+    <div class="grid grid-2">
+      <div class="list-card do reveal"><h3><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>What you get</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Farmer search by place or distance</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Unlimited hiring requests (one waiting request per farmer at a time)</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Posting jobs and hiring applicants</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>PDF receipts in the app</span></li></ul></div>
+      <div class="list-card reveal"><h3><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></span>Good to know</h3><ul>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Renews every month through Razorpay until you cancel.</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg><span>Cancel any time in <em>Profile → Manage subscription</em>.</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3Z"/><path d="M12 9v4M12 17h.01"/></svg><span>Cancelling stops renewal <strong>and</strong> ends search, requests and new job posts straight away. The current month isn't refunded.</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Your chats, hired farmers, work logs and receipts stay available.</span></li>
+      </ul></div>
     </div>
-    <div class="ks-two-col">
-      <div class="ks-list-card do">
-        <h3>What you get</h3>
-        <ul>
-          <li>Farmer search by place or distance</li>
-          <li>Unlimited hiring requests (one pending request per farmer at a time)</li>
-          <li>Posting jobs and hiring applicants</li>
-          <li>PDF receipts in the app</li>
-        </ul>
-      </div>
-      <div class="ks-list-card">
-        <h3>Good to know</h3>
-        <ul>
-          <li>It renews every month through Razorpay until you cancel.</li>
-          <li>You can cancel any time in <em>Profile → Manage subscription</em>.</li>
-          <li>Cancelling stops renewal <strong>and</strong> ends search, requests and new job posts straight away. The current month isn't refunded.</li>
-          <li>Your chats, hired farmers, work logs and receipts stay available after you cancel.</li>
-        </ul>
-      </div>
-    </div>
-    <div class="ks-callout note"><span class="em">⚖️</span><p>A hiring request isn't a contract. Agree wages, timings and duties directly with the farmer. Kisaan Setu isn't a party to that agreement and doesn't guarantee that anyone will turn up or be paid.</p></div>
+    <div class="callout note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3Z"/><path d="M12 9v4M12 17h.01"/></svg><p>A hiring request isn't a contract. Agree wages, timings and duties directly with the farmer. Kisaan Setu isn't a party to that agreement and doesn't guarantee that anyone will turn up or be paid.</p></div>
   </div>
 </section>
-<section class="ks-cta-band">
-  <div class="container">
-    <div class="ks-cta-band-inner">
-      <div class="ks-cta-band-text"><h2>Need help on your land?</h2><p>Search verified farmers near you in the Kisaan Setu app.</p></div>
-      <div class="ks-cta-band-btns">
-        <a href="app.html" class="btn btn-light fw-semibold px-5">Get the app</a>
-        <a href="faq.html" class="btn btn-outline-light fw-semibold px-5">Read the FAQ</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section-sm"><div class="container"><div class="cta-band reveal">
+  <div><h2>Need help on your land?</h2><p>Search verified farmers near you in the Kisaan Setu app.</p></div>
+  <div class="actions"><a class="btn btn-gold" href="app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a><a class="btn btn-ghost-light" href="faq.html">Read the FAQ</a></div>
+</div></div></section>
 
 </main>
-<footer class="ks-footer-new">
+<footer class="site-footer">
   <div class="container">
-    <div class="ks-footer-grid">
-      <div class="ks-footer-about">
-        <span class="ks-footer-brand">🌾 Kisaan Setu</span>
-        <p>Connecting farmers and landowners<br>directly, through our Android app.</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+        <p>An Android app that connects farmers looking for work with landowners who need help — directly, without agents.</p>
       </div>
-      <div class="ks-footer-col">
-        <h6>Learn</h6>
-        <a href="farmers.html">For farmers</a>
-        <a href="landlords.html">For landlords</a>
-        <a href="process.html">How it works</a>
-        <a href="safety.html">Safety &amp; privacy</a>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="farmers.html">For farmers</a></li><li><a href="landlords.html">For landlords</a></li><li><a href="process.html">How it works</a></li><li><a href="safety.html">Safety &amp; privacy</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Resources</h6>
-        <a href="info.html">Crop guide</a>
-        <a href="faq.html">FAQ</a>
-        <a href="app.html">Get the app</a>
-        <a href="support.html">Contact</a>
+      <div>
+        <h4>Resources</h4>
+        <ul><li><a href="info.html">Crop guide</a></li><li><a href="faq.html">FAQ</a></li><li><a href="app.html">Get the app</a></li><li><a href="support.html">Contact</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Legal</h6>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul>
       </div>
     </div>
-    <div class="ks-footer-bottom">
-      <p>© 2026 Kisaan Setu. This website is for information only — accounts, hiring and payments happen in the Kisaan Setu Android app.</p>
+    <div class="footer-note">
+      <span>© 2026 Kisaan Setu</span>
+      <span>This website is for information only. Accounts, hiring and payments happen in the Android app.</span>
     </div>
   </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="site.js"></script>
 </body>
 </html>

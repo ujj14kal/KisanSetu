@@ -1,205 +1,230 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data:; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; connect-src 'self' cdn.jsdelivr.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; img-src 'self' data:; font-src 'self' fonts.gstatic.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kisaan Setu — Farm work and hiring, directly</title>
 <meta name="description" content="Kisaan Setu is an Android app that connects farmers looking for work with landowners who need help — free for farmers, ₹49/month for landlords, no agents.">
-<link rel="canonical" href="https://kisansetu.in/">
+<meta name="theme-color" content="#1b5e20">
+<link rel="canonical" href="https://kisan-setu-vert.vercel.app/">
+<meta property="og:site_name" content="Kisaan Setu">
 <meta property="og:title" content="Kisaan Setu — Farm work and hiring, directly">
 <meta property="og:description" content="Kisaan Setu is an Android app that connects farmers looking for work with landowners who need help — free for farmers, ₹49/month for landlords, no agents.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kisansetu.in/">
-<meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
+<meta property="og:url" content="https://kisan-setu-vert.vercel.app/">
+<meta property="og:image" content="https://kisan-setu-vert.vercel.app/Assets/Images/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="Assets/Images/icon-192.png">
 <link rel="manifest" href="manifest.json">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="Home.css">
-<link rel="stylesheet" href="site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="Assets/Images/web/handshake.webp" fetchpriority="high">
+<script src="site.js" defer></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top ks-nav">
-  <div class="container">
-    <a class="navbar-brand ks-brand" href="index.html">🌾 Kisaan Setu</a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
-        <li class="nav-item"><a class="nav-link ks-nav-link active" href="index.html" aria-current="page">Home</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="farmers.html">For farmers</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="landlords.html">For landlords</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="process.html">How it works</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="safety.html">Safety</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Crop guide</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="faq.html">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="support.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-app" href="app.html">Get the app</a></li>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Kisaan Setu home"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+    <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="farmers.html">Farmers</a></li>
+        <li><a href="landlords.html">Landlords</a></li>
+        <li><a href="process.html">How it works</a></li>
+        <li><a href="safety.html">Safety</a></li>
+        <li><a href="info.html">Crop guide</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="support.html">Contact</a></li>
+        <li class="mobile-cta"><a href="app.html">Get the app</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="app.html"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>Farm work · India</span>
+      <h1>Farm work and farm hiring, <span class="accent">directly</span>.</h1>
+      <p class="lead">Kisaan Setu is an Android app that connects farmers looking for work with landowners who need help on their land — no agents in between, no cut from anyone's wages.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="process.html">See how it works <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-outline" href="app.html"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a>
+      </div>
+      <ul class="hero-points">
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free for farmers</li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aadhaar-checked profiles</li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>English · हिन्दी · ਪੰਜਾਬੀ</li>
       </ul>
     </div>
+    <div class="hero-media">
+      <div class="hero-photo"><img src="Assets/Images/web/handshake.webp" alt="A farmer and a landowner shaking hands in a wheat field" width="504" height="510" fetchpriority="high"></div>
+      <div class="phone" aria-hidden="true"><div class="phone-screen">
+  <div class="phone-top"><small>Good morning 🙏</small><strong>New hiring request</strong></div>
+  <div class="phone-body">
+    <div class="phone-row"><span class="av">RS</span><div><b>Rajinder Singh</b>Ludhiana · Harvesting</div><span class="ok">₹600/day</span></div>
+    <div class="phone-row"><span class="av" style="background:linear-gradient(135deg,#ffb74d,#e65100)">★</span><div><b>4.8 rating</b>12 reviews · Verified</div></div>
+    <div class="phone-row"><span class="av" style="background:linear-gradient(135deg,#4fc3f7,#1565c0)">☀</span><div><b>24° · Clear sky</b>Good day for field work</div></div>
+    <div class="phone-btn">Accept request</div>
   </div>
-</nav>
-<main>
-
-<section class="ks-hero">
-  <div class="ks-hero-overlay"></div>
-  <div class="container h-100">
-    <div class="ks-hero-inner">
-      <span class="ks-eyebrow">Agricultural employment · India</span>
-      <h1 class="ks-hero-h1">Find farm work.<br>Hire farmers.<br>Directly.</h1>
-      <p class="ks-hero-sub">Kisaan Setu is an Android app that connects farmers looking for work with landowners who need help on their land — without agents in between.</p>
-      <div class="ks-hero-ctas">
-        <a href="process.html" class="ks-cta-primary">See how it works</a>
-        <a href="app.html" class="ks-cta-ghost">Get the app</a>
-      </div>
+</div></div>
+      <div class="float-chip a"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>Aadhaar verified</b><small>Checked by our team</small></div></div>
     </div>
   </div>
 </section>
 
-<section class="ks-section">
+<section class="facts" aria-label="Key facts">
+  <div class="container"><div class="facts-grid">
+    <div class="fact"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><strong>Free</strong><span>for farmers, no cut from wages</span></div></div>
+    <div class="fact"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3M9 13c6.7 0 6.7-10 0-10"/></svg></span><div><strong>₹49 / month</strong><span>for landlords, cancel any time</span></div></div>
+    <div class="fact"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1"/><path d="m22 22-5-10-5 10M14 18h6"/></svg></span><div><strong>3 languages</strong><span>English, Hindi, Punjabi</span></div></div>
+    <div class="fact"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.1 6.1 9.9 3.9a2 2 0 0 0-1.8 0L3.6 6.2A1 1 0 0 0 3 7.1v12.8a1 1 0 0 0 1.4.9l3.7-1.9a2 2 0 0 1 1.8 0l4.2 2.2a2 2 0 0 0 1.8 0l4.5-2.3a1 1 0 0 0 .6-.9V5.1a1 1 0 0 0-1.4-.9l-3.7 1.9a2 2 0 0 1-1.8 0z"/><path d="M15 5.8v15M9 3.2v15"/></svg></span><div><strong>23 states</strong><span>in the built-in crop guide</span></div></div>
+  </div></div>
+</section>
+
+<section class="section">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">What we do</span>
-      <h2>One app, two kinds of users</h2>
-      <p>Farmers create a free profile and receive work. Landowners (we call them landlords) search for farmers, post jobs and hire directly.</p>
+    <div class="section-head reveal"><span class="eyebrow">Who it's for</span><h2>One app, two sides of the field</h2><p>Farmers make a free profile and get work. Landowners — we call them landlords — find farmers, post jobs and hire directly.</p></div>
+    <div class="grid grid-2">
+      <article class="audience reveal">
+        <div class="audience-img"><img src="Assets/Images/web/farmer-woman.webp" alt="A woman farmer holding a basket of freshly picked vegetables" width="763" height="500" loading="lazy"><span class="tag"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22 16 8M3.5 12.5 5 11l1.5 1.5a3.5 3.5 0 0 1 0 5L5 19l-1.5-1.5a3.5 3.5 0 0 1 0-5ZM7.5 8.5 9 7l1.5 1.5a3.5 3.5 0 0 1 0 5L9 15l-1.5-1.5a3.5 3.5 0 0 1 0-5ZM11.5 4.5 13 3l1.5 1.5a3.5 3.5 0 0 1 0 5L13 11l-1.5-1.5a3.5 3.5 0 0 1 0-5Z"/><path d="M15 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4ZM20 7h2v2a4 4 0 0 1-4 4h-2v-2a4 4 0 0 1 4-4Z"/></svg>For farmers · Free</span></div>
+        <div class="audience-body">
+          <h3>Get found, choose your work</h3>
+          <ul>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Show your skills, location and the days you're free</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Accept or decline hiring requests from landlords</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Apply to jobs posted near you</span></li>
+          </ul>
+          <a class="link-arrow" href="farmers.html">What farmers can do <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="audience reveal">
+        <div class="audience-img"><img src="Assets/Images/web/farmer-wheat.webp" alt="A farmer holding a bundle of wheat at sunset" width="720" height="490" loading="lazy"><span class="tag gold"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/></svg>For landlords · ₹49/month</span></div>
+        <div class="audience-body">
+          <h3>Find farmers near your land</h3>
+          <ul>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Search by place or distance, with ratings and verification</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Send a hiring request or post a job</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Chat, call and keep a shared work log</span></li>
+          </ul>
+          <a class="link-arrow" href="landlords.html">What landlords can do <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
     </div>
-    <div class="row g-4">
-      <div class="col-lg-6">
-        <div class="ks-role-card">
-          <div class="ks-role-tag farmer-tag">For farmers · Free</div>
-          <h3 class="ks-role-title">Get found and choose your work</h3>
-          <p class="ks-role-sub">Show your skills, location and the days you're free. Landlords can send you a hiring request, and you can apply to jobs they post. You decide what to accept.</p>
-          <a href="farmers.html" class="ks-role-cta farmer-cta">What farmers can do →</a>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">How it works</span><h2>From first search to finished work</h2><p>The same simple path every time — and nothing happens without the farmer saying yes.</p></div>
+    <ol class="steps"><li class="reveal"><h4>Find</h4><p>A landlord searches farmers near their land, or posts a job that farmers can apply to.</p></li><li class="reveal"><h4>Ask</h4><p>The landlord sends a hiring request. The farmer sees the details and accepts or declines.</p></li><li class="reveal"><h4>Agree</h4><p>Once accepted, they chat and call to agree wages, dates and duties between themselves.</p></li><li class="reveal"><h4>Record & rate</h4><p>Both keep a shared log of days and amounts, then rate each other when the work is done.</p></li></ol>
+    <p class="reveal" style="text-align:center;margin:34px 0 0"><a class="link-arrow" href="process.html">See every step in detail <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Inside the app</span><h2>Built for the way farm work really happens</h2></div>
+    <div class="grid grid-4"><div class="card hover reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 0 0 1.4 0l4.3-4.3a2 2 0 0 0 0-2.8L14 7.2a2 2 0 0 0-2.8 0L10 8.4"/><path d="m21 11-3.3-3.3"/><path d="M3 11 9.6 4.4a2 2 0 0 1 2.8 0"/><path d="m3 11 7.5 7.5a1 1 0 0 0 1.4 0"/><path d="m7.5 13.5 2 2M5 11l2.5-2.5"/></svg></span><h4>Direct hiring requests</h4><p>Landlords ask, farmers decide. No broker and no commission on wages.</p></div><div class="card hover reveal"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg></span><h4>Job posts</h4><p>Post work with dates, wage per day and workers needed. Farmers apply with a short note.</p></div><div class="card hover reveal"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></span><h4>Chat, photos & voice</h4><p>After a request is accepted: messages, photos, voice notes and calls.</p></div><div class="card hover reveal"><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><h4>Ratings after real work</h4><p>Only people who've worked together can rate each other — once per job.</p></div><div class="card hover reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5v0"/><path d="M19 19v3H6.5A2.5 2.5 0 0 1 4 19.5M8 7h7M8 11h5"/></svg></span><h4>Shared work log</h4><p>Days worked, amounts and what's been paid, visible to both sides.</p></div><div class="card hover reveal"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2M4.9 4.9l1.4 1.4M20 12h2M19.1 4.9l-1.4 1.4"/><path d="M15.9 13a4 4 0 1 0-7.6-2"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg></span><h4>Weather & mandi prices</h4><p>Local forecast with a farming tip, today's mandi rates and government schemes.</p></div><div class="card hover reveal"><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17a3.5 3.5 0 0 1 7 0M15 9h3M15 13h3"/></svg></span><h4>Aadhaar check</h4><p>Users upload their card. Our team reviews it and shows a Verified badge.</p></div><div class="card hover reveal"><span class="icon-tile red"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></span><h4>Report & block</h4><p>Report bad behaviour to our team, or block someone so they can't contact you.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="split">
+      <div class="reveal">
+        <span class="eyebrow">Krishi tools</span>
+        <h2>More than hiring</h2>
+        <p style="font-size:1.12rem">Every user gets practical farming information inside the app, in their own language.</p>
+        <div class="grid" style="gap:16px;margin-top:26px">
+          <div class="feature-row"><span class="icon-tile dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2M4.9 4.9l1.4 1.4M20 12h2M19.1 4.9l-1.4 1.4"/><path d="M15.9 13a4 4 0 1 0-7.6-2"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg></span><div><h4>Weather and a daily tip</h4><p style="color:rgba(255,255,255,.75)">A multi-day forecast for your area, with simple advice like when not to spray.</p></div></div>
+          <div class="feature-row"><span class="icon-tile dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span><div><h4>Today's mandi prices</h4><p style="color:rgba(255,255,255,.75)">Rates from AGMARKNET (data.gov.in) for your state, searchable by crop or market.</p></div></div>
+          <div class="feature-row"><span class="icon-tile dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/></svg></span><div><h4>Government schemes</h4><p style="color:rgba(255,255,255,.75)">Plain explanations of schemes like PM-KISAN and PMFBY, linking to official websites.</p></div></div>
         </div>
       </div>
-      <div class="col-lg-6">
-        <div class="ks-role-card landlord-role-card">
-          <div class="ks-role-tag landlord-tag">For landlords · ₹49/month</div>
-          <h3 class="ks-role-title">Find farmers near your land</h3>
-          <p class="ks-role-sub">Search farmer profiles by place or distance, see ratings, send hiring requests or post a job, then chat and keep a shared record of work done.</p>
-          <a href="landlords.html" class="ks-role-cta landlord-cta">What landlords can do →</a>
-        </div>
+      <div class="split-media reveal">
+        <img src="Assets/Images/web/farmer-paddy.webp" alt="A farmer carrying freshly harvested paddy" width="498" height="502" loading="lazy">
+        <div class="float-chip"><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2M4.9 4.9l1.4 1.4M20 12h2M19.1 4.9l-1.4 1.4"/><path d="M15.9 13a4 4 0 1 0-7.6-2"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg></span><div><b>24° · Clear sky</b><small>Good day for field work</small></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ks-section alt">
+<section class="section">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Inside the app</span>
-      <h2>Built for the way farm work actually happens</h2>
-    </div>
-    <div class="ks-feature-grid"><div class="ks-feature"><div class="ic">🤝</div><h4>Direct hiring requests</h4><p>A landlord sends a request, the farmer accepts or declines. No broker, no commission on wages.</p></div><div class="ks-feature"><div class="ic">📋</div><h4>Job posts</h4><p>Landlords post work with dates, wage per day and number of workers. Farmers apply with a short note.</p></div><div class="ks-feature"><div class="ic">💬</div><h4>Chat, photos & voice notes</h4><p>Once a request is accepted, both sides can chat, send photos and voice messages, and call.</p></div><div class="ks-feature"><div class="ic">⭐</div><h4>Ratings after real work</h4><p>Both sides can rate each other — but only after a request has been accepted between them.</p></div><div class="ks-feature"><div class="ic">📒</div><h4>Shared work log</h4><p>Record days worked and the amount agreed, and mark entries as paid. Both people see the same record.</p></div><div class="ks-feature"><div class="ic">🌦️</div><h4>Weather & mandi prices</h4><p>Local forecast with a simple farming tip, today's mandi prices and a list of government schemes.</p></div><div class="ks-feature"><div class="ic">🪪</div><h4>Aadhaar check</h4><p>Users upload their Aadhaar card. Our team reviews it and approved profiles show a Verified badge.</p></div><div class="ks-feature"><div class="ic">🗣️</div><h4>English, हिन्दी, ਪੰਜਾਬੀ</h4><p>Switch the whole app between English, Hindi and Punjabi at any time.</p></div></div>
-  </div>
-</section>
-
-<section class="ks-section">
-  <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Pricing</span>
-      <h2>Simple and upfront</h2>
-      <p>Kisaan Setu never takes a cut of anyone's wages.</p>
-    </div>
-    <div class="ks-price-grid">
-      <div class="ks-price">
-        <h3>Farmers</h3>
+    <div class="section-head reveal"><span class="eyebrow">Pricing</span><h2>Simple and upfront</h2><p>Kisaan Setu never takes a cut of anyone's wages.</p></div>
+    <div class="pricing">
+      <div class="price reveal">
+        <div class="who">Farmers</div>
         <div class="amount">Free</div>
+        <p class="lead" style="font-size:1rem;margin:0">Everything a farmer needs to find and do work.</p>
         <ul>
-          <li>Create a profile and get found by landlords</li>
-          <li>Receive hiring requests and apply to job posts</li>
-          <li>Chat, ratings, work log, weather and mandi prices</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Profile, hiring requests and job applications</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Chat, calls, ratings and work log</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Weather, mandi prices and crop guide</span></li>
         </ul>
       </div>
-      <div class="ks-price featured">
-        <h3>Landlords</h3>
+      <div class="price featured reveal">
+        <span class="badge">For landowners</span>
+        <div class="who">Landlords</div>
         <div class="amount">₹49 <small>/ month</small></div>
+        <p class="lead" style="font-size:1rem;margin:0">Paid in the app through Razorpay. Renews monthly.</p>
         <ul>
-          <li>Search farmers, send hiring requests and post jobs</li>
-          <li>Paid through Razorpay (UPI, card, netbanking); renews monthly</li>
-          <li>Cancel any time from the app — see <a href="faq.html#billing">billing FAQ</a> for what that means</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Farmer search by place or distance</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hiring requests, job posts and hiring applicants</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cancel any time — <a href="faq.html#billing">what cancelling means</a></span></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ks-section alt">
+<section class="section section-alt">
   <div class="container">
-    <div class="ks-section-header">
-      <span class="ks-section-label">Being clear</span>
-      <h2>What Kisaan Setu is — and isn't</h2>
-    </div>
-    <div class="ks-two-col">
-      <div class="ks-list-card do">
-        <h3>We do</h3>
-        <ul>
-          <li>Help farmers and landlords find and contact each other</li>
-          <li>Review uploaded Aadhaar cards and show a Verified badge</li>
-          <li>Keep phone numbers hidden until a request is accepted</li>
-          <li>Let users rate, report and block each other</li>
-        </ul>
-      </div>
-      <div class="ks-list-card dont">
-        <h3>We don't</h3>
-        <ul>
-          <li>Employ farmers or act as a labour contractor</li>
-          <li>Guarantee work, wages or that a person will show up</li>
-          <li>Handle wage payments between farmers and landlords</li>
-          <li>Check skills, land details or anything beyond identity</li>
-        </ul>
-      </div>
+    <div class="section-head reveal"><span class="eyebrow">Being clear</span><h2>What Kisaan Setu is — and isn't</h2><p>We'd rather you know exactly what to expect.</p></div>
+    <div class="grid grid-2">
+      <div class="list-card do reveal"><h3><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>We do</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Help farmers and landlords find and contact each other</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Review uploaded Aadhaar cards and show a Verified badge</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Keep phone numbers hidden until a request is accepted</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Let users rate, report and block each other</span></li></ul></div>
+      <div class="list-card dont reveal"><h3><span class="icon-tile red"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg></span>We don't</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Employ farmers or act as a labour contractor</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Guarantee work, wages or that someone will turn up</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Handle wage payments between farmers and landlords</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Check skills, land details or anything beyond identity</span></li></ul></div>
     </div>
   </div>
 </section>
-<section class="ks-cta-band">
-  <div class="container">
-    <div class="ks-cta-band-inner">
-      <div class="ks-cta-band-text"><h2>Want to try Kisaan Setu?</h2><p>Everything happens in our Android app — see how to get it.</p></div>
-      <div class="ks-cta-band-btns">
-        <a href="app.html" class="btn btn-light fw-semibold px-5">Get the app</a>
-        <a href="faq.html" class="btn btn-outline-light fw-semibold px-5">Read the FAQ</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section-sm"><div class="container"><div class="cta-band reveal">
+  <div><h2>Ready to try Kisaan Setu?</h2><p>Everything happens in our Android app. See how to get it and what it needs.</p></div>
+  <div class="actions"><a class="btn btn-gold" href="app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a><a class="btn btn-ghost-light" href="faq.html">Read the FAQ</a></div>
+</div></div></section>
 
 </main>
-<footer class="ks-footer-new">
+<footer class="site-footer">
   <div class="container">
-    <div class="ks-footer-grid">
-      <div class="ks-footer-about">
-        <span class="ks-footer-brand">🌾 Kisaan Setu</span>
-        <p>Connecting farmers and landowners<br>directly, through our Android app.</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+        <p>An Android app that connects farmers looking for work with landowners who need help — directly, without agents.</p>
       </div>
-      <div class="ks-footer-col">
-        <h6>Learn</h6>
-        <a href="farmers.html">For farmers</a>
-        <a href="landlords.html">For landlords</a>
-        <a href="process.html">How it works</a>
-        <a href="safety.html">Safety &amp; privacy</a>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="farmers.html">For farmers</a></li><li><a href="landlords.html">For landlords</a></li><li><a href="process.html">How it works</a></li><li><a href="safety.html">Safety &amp; privacy</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Resources</h6>
-        <a href="info.html">Crop guide</a>
-        <a href="faq.html">FAQ</a>
-        <a href="app.html">Get the app</a>
-        <a href="support.html">Contact</a>
+      <div>
+        <h4>Resources</h4>
+        <ul><li><a href="info.html">Crop guide</a></li><li><a href="faq.html">FAQ</a></li><li><a href="app.html">Get the app</a></li><li><a href="support.html">Contact</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Legal</h6>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul>
       </div>
     </div>
-    <div class="ks-footer-bottom">
-      <p>© 2026 Kisaan Setu. This website is for information only — accounts, hiring and payments happen in the Kisaan Setu Android app.</p>
+    <div class="footer-note">
+      <span>© 2026 Kisaan Setu</span>
+      <span>This website is for information only. Accounts, hiring and payments happen in the Android app.</span>
     </div>
   </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="site.js"></script>
 </body>
 </html>

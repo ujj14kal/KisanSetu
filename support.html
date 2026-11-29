@@ -1,114 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data:; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; connect-src 'self' cdn.jsdelivr.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; img-src 'self' data:; font-src 'self' fonts.gstatic.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — Kisaan Setu</title>
 <meta name="description" content="Contact the Kisaan Setu team by email for help with the app, your account, Aadhaar verification or the landlord subscription.">
-<link rel="canonical" href="https://kisansetu.in/support.html">
+<meta name="theme-color" content="#1b5e20">
+<link rel="canonical" href="https://kisan-setu-vert.vercel.app/support.html">
+<meta property="og:site_name" content="Kisaan Setu">
 <meta property="og:title" content="Contact — Kisaan Setu">
 <meta property="og:description" content="Contact the Kisaan Setu team by email for help with the app, your account, Aadhaar verification or the landlord subscription.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kisansetu.in/support.html">
-<meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
+<meta property="og:url" content="https://kisan-setu-vert.vercel.app/support.html">
+<meta property="og:image" content="https://kisan-setu-vert.vercel.app/Assets/Images/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="Assets/Images/icon-192.png">
 <link rel="manifest" href="manifest.json">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="Home.css">
-<link rel="stylesheet" href="site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top ks-nav">
-  <div class="container">
-    <a class="navbar-brand ks-brand" href="index.html">🌾 Kisaan Setu</a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="farmers.html">For farmers</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="landlords.html">For landlords</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="process.html">How it works</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="safety.html">Safety</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Crop guide</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="faq.html">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link active" href="support.html" aria-current="page">Contact</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-app" href="app.html">Get the app</a></li>
-      </ul>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Kisaan Setu home"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+    <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farmers.html">Farmers</a></li>
+        <li><a href="landlords.html">Landlords</a></li>
+        <li><a href="process.html">How it works</a></li>
+        <li><a href="safety.html">Safety</a></li>
+        <li><a href="info.html">Crop guide</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="support.html" aria-current="page">Contact</a></li>
+        <li class="mobile-cta"><a href="app.html">Get the app</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="app.html"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a>
   </div>
-</nav>
-<main>
-<section class="ks-page-hero">
-  <div class="container">
-    <span class="ks-eyebrow">Contact</span>
-    <h1>Talk to the Kisaan Setu team</h1>
-    <p>Questions about the app, your account, verification or the subscription — write to us by email.</p>
-  </div>
-</section>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav><span class="eyebrow">Contact</span><h1>Talk to the Kisaan Setu team</h1><p>Questions about the app, your account, verification or the subscription — write to us.</p></div></section>
 
-<section class="ks-section">
+<section class="section">
   <div class="container">
-    <div class="row g-4">
-      <div class="col-lg-7">
-        <div class="ks-contact-card">
-          <h3>Email us</h3>
-          <p class="text-muted">Please include your app username (never your password or OTP) and a short description of the problem. For payment questions, add the Razorpay payment ID from your receipt.</p>
-          <a class="ks-mail-btn" href="mailto:support@kisansetu.in?subject=Kisaan%20Setu%20support">✉️ support@kisansetu.in</a>
-          <p class="text-muted mt-3 mb-0">Common topics: account &amp; login, Aadhaar verification, hiring requests, job posts, subscription &amp; billing, reporting a user, deleting your data.</p>
-        </div>
-        <div class="ks-callout info"><span class="em">📖</span><p>Many answers are already in the <a href="faq.html">FAQ</a> — including how to cancel a subscription and how to delete your account.</p></div>
+    <div class="grid" style="grid-template-columns:1.25fr .75fr;gap:24px" id="contact-grid">
+      <div class="contact-card reveal">
+        <span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+        <h3 style="margin-top:18px">Email us</h3>
+        <p style="color:var(--muted)">Include your app username (never your password or OTP) and a short description. For payment questions, add the Razorpay payment ID from your receipt.</p>
+        <a class="mail-big" href="mailto:support@kisansetu.in?subject=Kisaan%20Setu%20support"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>support@kisansetu.in</a>
+        <ul class="topic-list"><li>Account &amp; login</li><li>Aadhaar verification</li><li>Hiring requests</li><li>Job posts</li><li>Subscription &amp; billing</li><li>Reporting a user</li><li>Deleting your data</li></ul>
+        <div class="callout info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Many answers are already in the <a href="faq.html">FAQ</a> — including how to cancel a subscription and delete your account.</p></div>
       </div>
-      <div class="col-lg-5">
-        <div class="ks-contact-card">
-          <h3>Grievance Officer</h3>
-          <p class="mb-1"><strong>Ujjwal Kalra</strong></p>
-          <p class="mb-1">Email: <a href="mailto:support@kisansetu.in">support@kisansetu.in</a></p>
-          <p class="text-muted mb-0">For complaints under the IT Rules 2021 and the DPDP Act 2023. See the <a href="privacy.html">Privacy Policy</a>.</p>
+      <div style="display:grid;gap:20px;align-content:start">
+        <div class="contact-card reveal">
+          <span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 16 3-8 3 8c-.9.7-1.9 1-3 1s-2.1-.3-3-1ZM2 16l3-8 3 8c-.9.7-1.9 1-3 1s-2.1-.3-3-1Z"/><path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+          <h3 style="margin-top:18px">Grievance Officer</h3>
+          <p style="margin:0"><strong>Ujjwal Kalra</strong><br>Email: <a href="mailto:support@kisansetu.in">support@kisansetu.in</a></p>
+          <p style="color:var(--muted);margin:10px 0 0;font-size:.95rem">For complaints under the IT Rules 2021 and the DPDP Act 2023. See the <a href="privacy.html">Privacy Policy</a>.</p>
         </div>
-        <div class="ks-callout note"><span class="em">⚠️</span><p>Kisaan Setu will never ask for your password, OTP or Aadhaar number by email or phone, and never charges farmers.</p></div>
+        <div class="contact-card reveal" style="background:var(--gold-100);border-color:#ffe2a1">
+          <span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3Z"/><path d="M12 9v4M12 17h.01"/></svg></span>
+          <h3 style="margin-top:18px">Stay safe</h3>
+          <p style="margin:0">Kisaan Setu will never ask for your password, OTP or Aadhaar number by email or phone, and never charges farmers.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
+<style>@media (max-width: 860px) { #contact-grid { grid-template-columns: 1fr !important; } }</style>
 
 </main>
-<footer class="ks-footer-new">
+<footer class="site-footer">
   <div class="container">
-    <div class="ks-footer-grid">
-      <div class="ks-footer-about">
-        <span class="ks-footer-brand">🌾 Kisaan Setu</span>
-        <p>Connecting farmers and landowners<br>directly, through our Android app.</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+        <p>An Android app that connects farmers looking for work with landowners who need help — directly, without agents.</p>
       </div>
-      <div class="ks-footer-col">
-        <h6>Learn</h6>
-        <a href="farmers.html">For farmers</a>
-        <a href="landlords.html">For landlords</a>
-        <a href="process.html">How it works</a>
-        <a href="safety.html">Safety &amp; privacy</a>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="farmers.html">For farmers</a></li><li><a href="landlords.html">For landlords</a></li><li><a href="process.html">How it works</a></li><li><a href="safety.html">Safety &amp; privacy</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Resources</h6>
-        <a href="info.html">Crop guide</a>
-        <a href="faq.html">FAQ</a>
-        <a href="app.html">Get the app</a>
-        <a href="support.html">Contact</a>
+      <div>
+        <h4>Resources</h4>
+        <ul><li><a href="info.html">Crop guide</a></li><li><a href="faq.html">FAQ</a></li><li><a href="app.html">Get the app</a></li><li><a href="support.html">Contact</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Legal</h6>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul>
       </div>
     </div>
-    <div class="ks-footer-bottom">
-      <p>© 2026 Kisaan Setu. This website is for information only — accounts, hiring and payments happen in the Kisaan Setu Android app.</p>
+    <div class="footer-note">
+      <span>© 2026 Kisaan Setu</span>
+      <span>This website is for information only. Accounts, hiring and payments happen in the Android app.</span>
     </div>
   </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="site.js"></script>
 </body>
 </html>

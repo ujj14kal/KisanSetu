@@ -1,13 +1,11 @@
-const CACHE = "kisansetu-v4-info";
+const CACHE = "kisansetu-v5-design";
 const SHELL = [
   "/",
   "/index.html",
-  "/Home.css",
-  "/site.css",
+  "/styles.css",
   "/site.js",
   "/Assets/Images/favicon.svg",
-  "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css",
-  "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js",
+  "/Assets/Images/web/logo.svg",
 ];
 
 self.addEventListener("install", (e) => {

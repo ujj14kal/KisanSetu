@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#2e7d32"/>
-  <text x="32" y="46" font-size="36" text-anchor="middle" font-family="system-ui">🌾</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Kisaan Setu">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#43A047"/><stop offset="1" stop-color="#1B5E20"/></linearGradient></defs>
+  <rect width="108" height="108" rx="28" fill="url(#g)"/>
+  <path d="M30 76V58a24 24 0 0 1 48 0v18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M22 78h64" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M54 76V58" stroke="#C5E1A5" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M54 62c0-9-8-14-15-12 1 8 8 13 15 12z" fill="#C5E1A5"/>
+  <path d="M54 58c0-9 8-15 15-13-1 8-8 14-15 13z" fill="#fff"/>
 </svg>

@@ -1,149 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com; img-src 'self' data:; font-src 'self' cdn.jsdelivr.net fonts.gstatic.com; connect-src 'self' cdn.jsdelivr.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; img-src 'self' data:; font-src 'self' fonts.gstatic.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAQ — Kisaan Setu</title>
 <meta name="description" content="Answers about Kisaan Setu: how it works for farmers and landlords, the ₹49 subscription, cancelling, Aadhaar checks, privacy and safety.">
-<link rel="canonical" href="https://kisansetu.in/faq.html">
+<meta name="theme-color" content="#1b5e20">
+<link rel="canonical" href="https://kisan-setu-vert.vercel.app/faq.html">
+<meta property="og:site_name" content="Kisaan Setu">
 <meta property="og:title" content="FAQ — Kisaan Setu">
 <meta property="og:description" content="Answers about Kisaan Setu: how it works for farmers and landlords, the ₹49 subscription, cancelling, Aadhaar checks, privacy and safety.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kisansetu.in/faq.html">
-<meta property="og:image" content="https://kisansetu.in/Assets/Images/og-image.png">
+<meta property="og:url" content="https://kisan-setu-vert.vercel.app/faq.html">
+<meta property="og:image" content="https://kisan-setu-vert.vercel.app/Assets/Images/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="Assets/Images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="Assets/Images/icon-192.png">
 <link rel="manifest" href="manifest.json">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="Home.css">
-<link rel="stylesheet" href="site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top ks-nav">
-  <div class="container">
-    <a class="navbar-brand ks-brand" href="index.html">🌾 Kisaan Setu</a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="farmers.html">For farmers</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="landlords.html">For landlords</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="process.html">How it works</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="safety.html">Safety</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="info.html">Crop guide</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link active" href="faq.html" aria-current="page">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-link" href="support.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link ks-nav-app" href="app.html">Get the app</a></li>
-      </ul>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Kisaan Setu home"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+    <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farmers.html">Farmers</a></li>
+        <li><a href="landlords.html">Landlords</a></li>
+        <li><a href="process.html">How it works</a></li>
+        <li><a href="safety.html">Safety</a></li>
+        <li><a href="info.html">Crop guide</a></li>
+        <li><a href="faq.html" aria-current="page">FAQ</a></li>
+        <li><a href="support.html">Contact</a></li>
+        <li class="mobile-cta"><a href="app.html">Get the app</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="app.html"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a>
   </div>
-</nav>
-<main>
-<section class="ks-page-hero">
-  <div class="container">
-    <span class="ks-eyebrow">FAQ</span>
-    <h1>Frequently asked questions</h1>
-    <p>Short answers about accounts, hiring, payments and privacy.</p>
-  </div>
-</section>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>FAQ</span></nav><span class="eyebrow">FAQ</span><h1>Frequently asked questions</h1><p>Short answers about accounts, hiring, payments and privacy.</p></div></section>
 
-<section class="ks-section">
-  <div class="container ks-faq" style="max-width:860px">
-    <div class="ks-faq-group">
-      <h3>General</h3>
-      <details><summary>What is Kisaan Setu?</summary><p>An Android app that helps farmers looking for work and landowners who need workers find each other and work together directly — with hiring requests, job posts, chat, ratings and a shared work log.</p></details>
-      <details><summary>Can I sign up or log in on this website?</summary><p>No. This website is for information only. Accounts, search, hiring, chat and payments all happen in the Android app. See <a href="app.html">Get the app</a>.</p></details>
-      <details><summary>Is there an iPhone app?</summary><p>Not at the moment. Kisaan Setu is available for Android phones only.</p></details>
-      <details><summary>Which languages does the app support?</summary><p>English, Hindi and Punjabi. You can switch from the welcome screen or from <em>Profile → Settings → Language</em>.</p></details>
-      <details><summary>Does Kisaan Setu employ farmers or guarantee work?</summary><p>No. We help people find and contact each other. We don't employ anyone, act as a labour contractor, or guarantee work, wages or attendance.</p></details>
-    </div>
-
-    <div class="ks-faq-group">
-      <h3>For farmers</h3>
-      <details><summary>Do farmers pay anything?</summary><p>No. Kisaan Setu is free for farmers, and we never take a cut of your wages.</p></details>
-      <details><summary>How do landlords find me?</summary><p>Landlords search by place or distance and filter by skill and availability. Keeping your location, skill and availability calendar up to date helps you appear in the right searches.</p></details>
-      <details><summary>What happens if I decline a request?</summary><p>The landlord is told, and they can't send you another request for 6 hours.</p></details>
-      <details><summary>Can I apply to jobs myself?</summary><p>Yes. Open the Jobs tab to see open jobs posted by landlords, sorted by nearest, newest or highest wage, and apply with a short note. You can withdraw until the landlord answers.</p></details>
-      <details><summary>Does Kisaan Setu pay my wages?</summary><p>No. Wages are paid directly by the landlord. The work log in the app is a shared record of days and amounts so both sides agree on what's owed.</p></details>
-    </div>
-
-    <div class="ks-faq-group">
-      <h3>For landlords</h3>
-      <details><summary>What does the ₹49/month subscription include?</summary><p>Farmer search (by place or distance), hiring requests, posting jobs and hiring applicants. Chat, calls, work logs and ratings come with every accepted request.</p></details>
-      <details><summary>Can I use Kisaan Setu without subscribing?</summary><p>You can create an account and profile, but searching farmers, sending requests and posting jobs need an active subscription.</p></details>
-      <details><summary>Is there a limit on hiring requests?</summary><p>No monthly limit. You can have one waiting request per farmer at a time, and after a decline you wait 6 hours before asking the same farmer again.</p></details>
-    </div>
-
-    <div class="ks-faq-group" id="billing">
-      <h3>Payments & billing</h3>
-      <details><summary>How do I pay?</summary><p>Inside the app, through Razorpay — UPI, cards or netbanking. Kisaan Setu doesn't see or store your card or UPI details.</p></details>
-      <details><summary>Does it renew automatically?</summary><p>Yes, every month, until you cancel.</p></details>
-      <details><summary>How do I cancel?</summary><p>In the app: <em>Profile → Settings → Manage subscription → Cancel subscription</em>. You'll be asked to confirm.</p></details>
-      <details><summary>What happens when I cancel?</summary><p>Renewal stops and you won't be charged again. Farmer search, new requests and new job posts stop straight away — access does not continue to the end of the month, and the current month isn't refunded. Your chats, hired farmers, work logs and receipts remain available.</p></details>
-      <details><summary>Where are my receipts?</summary><p>In <em>Profile → Manage subscription</em>. Tap a payment to download a PDF receipt.</p></details>
-    </div>
-
-    <div class="ks-faq-group">
-      <h3>Verification & safety</h3>
-      <details><summary>Why do I need to upload my Aadhaar card?</summary><p>So our team can check you are who you say you are. Approved profiles show a Verified badge, which helps others trust you.</p></details>
-      <details><summary>Is the Aadhaar check done through UIDAI?</summary><p>No. It's a manual review of the photos you upload by Kisaan Setu's team, not a UIDAI e-KYC.</p></details>
-      <details><summary>How long does verification take?</summary><p>It depends on how many cards are waiting. Your profile shows <em>Verification pending</em> until a reviewer approves it, and you'll get a notification when it's approved or if you need to re-upload.</p></details>
-      <details><summary>Who can see my phone number?</summary><p>Only the person whose request you accepted (or the landlord who hired you from a job post, and vice versa). It never appears in search.</p></details>
-      <details><summary>Are chats private?</summary><p>Only the two people in a chat can read it in the app. Chats are stored on our servers and are not end-to-end encrypted.</p></details>
-      <details><summary>Someone is behaving badly. What can I do?</summary><p>Use <em>Report</em> on their profile or in the chat menu, and <em>Block</em> to stop them contacting you. Reports go to our team.</p></details>
-      <details><summary>How do I delete my account?</summary><p>In the app: <em>Profile → Delete account</em>, then type DELETE to confirm. Your profile is removed and you're signed out. To make sure your Aadhaar photos are erased too, email <a href="mailto:support@kisansetu.in">support@kisansetu.in</a>.</p></details>
-    </div>
+<section class="section">
+  <div class="container narrow faq">
+    <nav class="faq-index" aria-label="FAQ sections"><a href="#general">General</a><a href="#farmers">Farmers</a><a href="#landlords">Landlords</a><a href="#billing">Payments</a><a href="#safety">Verification &amp; safety</a></nav>
+    <div class="faq-group reveal" id="general"><h3><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></span>General</h3><details><summary>What is Kisaan Setu?</summary><div class="answer"><p>An Android app that helps farmers looking for work and landowners who need workers find each other and work together directly — with hiring requests, job posts, chat, ratings and a shared work log.</p></div></details><details><summary>Can I sign up or log in on this website?</summary><div class="answer"><p>No. This website is for information only. Accounts, search, hiring, chat and payments all happen in the Android app. See <a href="app.html">Get the app</a>.</p></div></details><details><summary>Is there an iPhone app?</summary><div class="answer"><p>Not at the moment. Kisaan Setu is for Android phones only.</p></div></details><details><summary>Which languages does the app support?</summary><div class="answer"><p>English, Hindi and Punjabi. Switch from the welcome screen or from <em>Profile → Settings → Language</em>.</p></div></details><details><summary>Does Kisaan Setu employ farmers or guarantee work?</summary><div class="answer"><p>No. We help people find and contact each other. We don't employ anyone, act as a labour contractor, or guarantee work, wages or attendance.</p></div></details></div>
+    <div class="faq-group reveal" id="farmers"><h3><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22 16 8M3.5 12.5 5 11l1.5 1.5a3.5 3.5 0 0 1 0 5L5 19l-1.5-1.5a3.5 3.5 0 0 1 0-5ZM7.5 8.5 9 7l1.5 1.5a3.5 3.5 0 0 1 0 5L9 15l-1.5-1.5a3.5 3.5 0 0 1 0-5ZM11.5 4.5 13 3l1.5 1.5a3.5 3.5 0 0 1 0 5L13 11l-1.5-1.5a3.5 3.5 0 0 1 0-5Z"/><path d="M15 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4ZM20 7h2v2a4 4 0 0 1-4 4h-2v-2a4 4 0 0 1 4-4Z"/></svg></span>For farmers</h3><details><summary>Do farmers pay anything?</summary><div class="answer"><p>No. Kisaan Setu is free for farmers, and we never take a cut of your wages.</p></div></details><details><summary>How do landlords find me?</summary><div class="answer"><p>Landlords search by place or distance and filter by skill and availability. Keeping your location, skill and availability calendar up to date helps you show up in the right searches.</p></div></details><details><summary>What happens if I decline a request?</summary><div class="answer"><p>The landlord is told, and they can't send you another request for 6 hours.</p></div></details><details><summary>Can I apply to jobs myself?</summary><div class="answer"><p>Yes. Open the Jobs tab to see open jobs from landlords, sorted by nearest, newest or highest wage, and apply with a short note. You can withdraw until the landlord answers.</p></div></details><details><summary>Does Kisaan Setu pay my wages?</summary><div class="answer"><p>No. Wages are paid directly by the landlord. The work log is a shared record of days and amounts so both sides agree on what's owed.</p></div></details></div>
+    <div class="faq-group reveal" id="landlords"><h3><span class="icon-tile gold"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/></svg></span>For landlords</h3><details><summary>What does the ₹49/month subscription include?</summary><div class="answer"><p>Farmer search by place or distance, hiring requests, posting jobs and hiring applicants. Chat, calls, work logs and ratings come with every accepted request.</p></div></details><details><summary>Can I use Kisaan Setu without subscribing?</summary><div class="answer"><p>You can create an account and profile, but searching farmers, sending requests and posting jobs need an active subscription.</p></div></details><details><summary>Is there a limit on hiring requests?</summary><div class="answer"><p>No monthly limit. You can have one waiting request per farmer at a time, and after a decline you wait 6 hours before asking the same farmer again.</p></div></details></div>
+    <div class="faq-group reveal" id="billing"><h3><span class="icon-tile "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg></span>Payments & billing</h3><details><summary>How do I pay?</summary><div class="answer"><p>Inside the app, through Razorpay — UPI, cards or netbanking. Kisaan Setu doesn't see or store your card or UPI details.</p></div></details><details><summary>Does it renew automatically?</summary><div class="answer"><p>Yes, every month, until you cancel.</p></div></details><details><summary>How do I cancel?</summary><div class="answer"><p>In the app: <em>Profile → Settings → Manage subscription → Cancel subscription</em>. You'll be asked to confirm.</p></div></details><details><summary>What happens when I cancel?</summary><div class="answer"><p>Renewal stops and you won't be charged again. Farmer search, new requests and new job posts stop straight away — access doesn't continue to the end of the month, and the current month isn't refunded. Your chats, hired farmers, work logs and receipts remain available.</p></div></details><details><summary>Where are my receipts?</summary><div class="answer"><p>In <em>Profile → Manage subscription</em>. Tap a payment to download a PDF receipt.</p></div></details></div>
+    <div class="faq-group reveal" id="safety"><h3><span class="icon-tile sky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>Verification & safety</h3><details><summary>Why do I need to upload my Aadhaar card?</summary><div class="answer"><p>So our team can check you are who you say you are. Approved profiles show a Verified badge, which helps others trust you.</p></div></details><details><summary>Is the Aadhaar check done through UIDAI?</summary><div class="answer"><p>No. It's a manual review of the photos you upload by Kisaan Setu's team, not a UIDAI e-KYC.</p></div></details><details><summary>How long does verification take?</summary><div class="answer"><p>It depends on how many cards are waiting. Your profile shows <em>Verification pending</em> until a reviewer approves it, and you'll get a notification when it's approved or if you need to re-upload.</p></div></details><details><summary>Who can see my phone number?</summary><div class="answer"><p>Only the person whose request you accepted (or the landlord who hired you from a job post, and vice versa). It never appears in search.</p></div></details><details><summary>Are chats private?</summary><div class="answer"><p>Only the two people in a chat can read it in the app. Chats are stored on our servers and are not end-to-end encrypted.</p></div></details><details><summary>Someone is behaving badly. What can I do?</summary><div class="answer"><p>Use <em>Report</em> on their profile or in the chat menu, and <em>Block</em> to stop them contacting you. Reports go to our team.</p></div></details><details><summary>How do I delete my account?</summary><div class="answer"><p>In the app: <em>Profile → Delete account</em>, then type DELETE to confirm. Your profile is removed and you're signed out. To make sure your Aadhaar photos are erased too, contact us.</p></div></details></div>
   </div>
 </section>
-<section class="ks-cta-band">
-  <div class="container">
-    <div class="ks-cta-band-inner">
-      <div class="ks-cta-band-text"><h2>Still have a question?</h2><p>Write to us — details on the Contact page.</p></div>
-      <div class="ks-cta-band-btns">
-        <a href="app.html" class="btn btn-light fw-semibold px-5">Get the app</a>
-        <a href="faq.html" class="btn btn-outline-light fw-semibold px-5">Read the FAQ</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section-sm"><div class="container"><div class="cta-band reveal">
+  <div><h2>Still have a question?</h2><p>See the Contact page.</p></div>
+  <div class="actions"><a class="btn btn-gold" href="app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Get the app</a><a class="btn btn-ghost-light" href="faq.html">Read the FAQ</a></div>
+</div></div></section>
 
 </main>
-<footer class="ks-footer-new">
+<footer class="site-footer">
   <div class="container">
-    <div class="ks-footer-grid">
-      <div class="ks-footer-about">
-        <span class="ks-footer-brand">🌾 Kisaan Setu</span>
-        <p>Connecting farmers and landowners<br>directly, through our Android app.</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html"><img src="Assets/Images/web/logo.svg" alt="" width="38" height="38">Kisaan Setu</a>
+        <p>An Android app that connects farmers looking for work with landowners who need help — directly, without agents.</p>
       </div>
-      <div class="ks-footer-col">
-        <h6>Learn</h6>
-        <a href="farmers.html">For farmers</a>
-        <a href="landlords.html">For landlords</a>
-        <a href="process.html">How it works</a>
-        <a href="safety.html">Safety &amp; privacy</a>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="farmers.html">For farmers</a></li><li><a href="landlords.html">For landlords</a></li><li><a href="process.html">How it works</a></li><li><a href="safety.html">Safety &amp; privacy</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Resources</h6>
-        <a href="info.html">Crop guide</a>
-        <a href="faq.html">FAQ</a>
-        <a href="app.html">Get the app</a>
-        <a href="support.html">Contact</a>
+      <div>
+        <h4>Resources</h4>
+        <ul><li><a href="info.html">Crop guide</a></li><li><a href="faq.html">FAQ</a></li><li><a href="app.html">Get the app</a></li><li><a href="support.html">Contact</a></li></ul>
       </div>
-      <div class="ks-footer-col">
-        <h6>Legal</h6>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul>
       </div>
     </div>
-    <div class="ks-footer-bottom">
-      <p>© 2026 Kisaan Setu. This website is for information only — accounts, hiring and payments happen in the Kisaan Setu Android app.</p>
+    <div class="footer-note">
+      <span>© 2026 Kisaan Setu</span>
+      <span>This website is for information only. Accounts, hiring and payments happen in the Android app.</span>
     </div>
   </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="site.js"></script>
 </body>
 </html>
