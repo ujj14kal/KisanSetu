@@ -201,13 +201,14 @@ ul { margin: 0; }
   position: relative; height: 100%; border-radius: 40px; overflow: hidden; background: #f4f8f3;
   display: flex; flex-direction: column;
 }
-.island { position: absolute; top: 10px; left: 50%; width: 92px; height: 26px; margin-left: -46px; border-radius: 20px; background: #050605; z-index: 3; }
+.island { position: absolute; top: 10px; left: 50%; width: 72px; height: 21px; margin-left: -36px; border-radius: 14px; background: #050605; z-index: 3; }
 .status {
-  position: absolute; top: 0; left: 0; right: 0; height: 44px; padding: 13px 22px 0 26px; z-index: 2;
-  display: flex; justify-content: space-between; color: #fff; font: 700 .78rem/1 var(--font-body);
+  position: absolute; top: 0; left: 0; right: 0; height: 40px; padding-top: 14px; z-index: 2;
+  display: grid; grid-template-columns: 1fr 84px 1fr; align-items: start; color: #fff; font: 700 .74rem/1 var(--font-body);
 }
-.status .sys { display: flex; gap: 5px; align-items: center; }
-.status svg { height: 10px; width: auto; fill: currentColor; }
+.status b { justify-self: center; letter-spacing: .01em; }
+.status .sys { grid-column: 3; justify-self: center; display: flex; gap: 4px; align-items: center; }
+.status svg { height: 9px; width: auto; fill: currentColor; }
 .phone-top { background: linear-gradient(135deg, #43a047, #1b5e20); color: #fff; padding: 52px 18px 20px; border-radius: 0 0 24px 24px; }
 .phone-top small { display: block; opacity: .85; font-size: .76rem; margin-bottom: 2px; }
 .phone-top strong { font: 800 1.12rem/1.2 var(--font-head); }
